@@ -1,0 +1,18 @@
+[project]
+name = "lookahead-bias-checker"
+version = "0.1.0"
+description = "Find lookahead bias in pandas backtests: static scan plus a truncation test"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+lookahead-check = "lookahead_check.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["lookahead_check"]
