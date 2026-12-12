@@ -2,6 +2,8 @@
 
 # lookahead-bias-checker
 
+[![tests](https://github.com/lovgolf/lookahead-bias-checker/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lovgolf/lookahead-bias-checker/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Lookahead bias means a backtest uses information that would not have existed yet, usually tomorrow's price. It is the
 most common reason a backtest looks amazing and then fails live. This repo has two checks:
 
